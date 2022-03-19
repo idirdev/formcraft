@@ -81,3 +81,25 @@ src/
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Français
+
+Constructeur de formulaires par glisser-déposer avec aperçu en direct et export JSON. Créez des formulaires visuellement avec une interface à 3 panneaux intuitive — sans code requis.
+
+### Fonctionnalités
+
+- **Glisser-Déposer** — Faites glisser des types de champs depuis la palette vers le canvas
+- **9 types de champs** — Texte, Email, Nombre, Textarea, Select, Case à cocher, Groupe radio, Date, Upload
+- **Aperçu en direct** — Basculez en mode aperçu pour voir exactement le rendu final
+- **Configuration des champs** — Modifiez les libellés, placeholders, textes d'aide, règles de validation
+- **Export JSON** — Exportez le schéma complet du formulaire en JSON
+- **Interface 3 panneaux** — Palette (gauche), Canvas (centre), Paramètres (droite)
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
